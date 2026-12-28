@@ -21,7 +21,7 @@ I am Nafis Sazeed, a hydrologist who builds and calibrates numerical models of g
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/sazeedn/WRR_Sequence"><img src="assets/card_shelf.png" alt="Cross-section of simulated river, shoreface, shelf and slope deposits"></a>
-<br><b><a href="https://github.com/sazeedn/WRR_Sequence">WRR_Sequence</a></b> · MATLAB
+<br><b><a href="https://github.com/sazeedn/WRR_Sequence">WRR_Sequence</a></b> · MATLAB · Julia
 <br>Groundwater flow and salt transport on a moving mesh, driven by Sequence output. Developed with Vaughan Voller, Mark Person and Loc Luong. <a href="https://doi.org/10.5281/zenodo.17497598">Archived on Zenodo</a>.
 </td>
 <td width="50%" valign="top">
